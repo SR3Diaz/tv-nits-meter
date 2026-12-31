@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colori fissi, non quelli del telefono: contrasto del testo almeno 4,5:1 (M4, passo 6b). Provato solo sul Find X9. -->
+    <style name="Theme.TvNitsMeter" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:buttonStyle">@style/Widget.TvNitsMeter.Button</item>
+        <item name="android:alertDialogTheme">@style/Theme.TvNitsMeter.Dialog</item>
+    </style>
+
+    <!-- Dialoghi con gli stessi colori fissi: altrimenti dove i dialoghi sono chiari il testo bianco non si legge. -->
+    <style name="Theme.TvNitsMeter.Dialog" parent="android:Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- Pulsante spento ben diverso da quello acceso; 48dp di altezza minima per il tocco. -->
+    <style name="Widget.TvNitsMeter.Button" parent="android:Widget.DeviceDefault.Button">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/button_text</item>
+        <!-- fondo fisso anche lui: il contrasto del testo non dipende dal tema del telefono -->
+        <item name="android:backgroundTint">@color/button_background</item>
+    </style>
+
+    <style name="TextAppearance.TvNitsMeter.Heading" parent="android:TextAppearance.DeviceDefault.Medium">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="TextAppearance.TvNitsMeter.Headline" parent="android:TextAppearance.DeviceDefault.Large">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+</resources>

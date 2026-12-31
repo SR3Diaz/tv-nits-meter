@@ -1,0 +1,7 @@
+# Fine riga Unix ovunque: gradlew con i fine riga di Windows non parte in CI.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.mp4 binary
+*.dng binary
+*.png binary

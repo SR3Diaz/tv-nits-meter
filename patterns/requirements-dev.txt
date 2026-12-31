@@ -1,0 +1,5 @@
+# Dipendenze di sviluppo e CI per patterns/ e scripts/. Perché ci sono: docs/adr/0005-dipendenze-di-sviluppo.md
+numpy==2.5.5
+colour-science==0.4.7
+pytest==9.2.0
+ruff==0.17.6

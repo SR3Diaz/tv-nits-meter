@@ -1,0 +1,2 @@
+# Dipendenze della v0 (tools/v0/). Perché ci sono: docs/adr/0009-dipendenze-v0.md
+rawpy==0.28.0

@@ -1,0 +1,46 @@
+# Chiavi e segreti: mai nel repository (CONSTRAINTS.md, floor)
+*.pem
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+local.properties
+signing.properties
+keystore.properties
+
+# APK, catture RAW, foto e video: si pubblicano solo nelle release
+*.apk
+*.idsig
+*.dng
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+*.mov
+*.mkv
+
+# Build e ambienti
+build/
+.gradle/
+.kotlin/
+.idea/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+out/
+*.hprof
+
+# File con dati personali o superati
+PROMPT-sviluppo.md
+*_report.md
+
+# Prototipo web: resta sul disco, non entra nel repository
+web/
+test.js
+serve.py
+avvia.bat
+reports/
+research_notes/

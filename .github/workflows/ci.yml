@@ -1,0 +1,113 @@
+# CI di tv-nits-meter: docs/design.md, file 10. Versioni, SHA e motivi: docs/adr/0005-dipendenze-di-sviluppo.md
+# Le azioni sono fissate allo SHA del commit; il commento accanto dice la versione.
+name: ci
+
+on:
+  push:
+    branches: ["**"] # solo rami: il push di un tag non rifà i controlli
+  pull_request:
+  workflow_dispatch: # a mano: genera e verifica i video
+  release:
+    types: [published] # anche a ogni release
+
+permissions:
+  contents: read
+
+jobs:
+  controlli:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # floor-guard confronta con la base: serve la storia intera
+          persist-credentials: false
+
+      # Prima dei passi che creano file (cache, build): gitleaks deve vedere solo il repository.
+      - name: gitleaks
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/gitleaks.tar.gz" https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $RUNNER_TEMP/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/gitleaks.tar.gz" -C "$RUNNER_TEMP" gitleaks
+          "$RUNNER_TEMP/gitleaks" dir . --redact --no-banner
+
+      - name: osv-scanner
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/osv-scanner" https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_linux_amd64
+          echo "fb7dab19a8bd9bbe5c3189f09d4b7ee1820c9553a23bac202648a56efd2f6ee8  $RUNNER_TEMP/osv-scanner" | sha256sum -c -
+          chmod +x "$RUNNER_TEMP/osv-scanner"
+          "$RUNNER_TEMP/osv-scanner" scan source -r .
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14.6"
+          cache: pip
+          cache-dependency-path: |
+            patterns/requirements-dev.txt
+            tools/v0/requirements.txt
+      - run: pip install -r patterns/requirements-dev.txt -r tools/v0/requirements.txt
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.19.0"
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21.0.13.1+2"
+          cache: gradle
+
+      # Base: nelle pull request il ramo di destinazione; nei push il commit di prima.
+      # Al primo push "before" è fatto di zeri e floor-guard usa l'albero vuoto.
+      - name: floor-guard
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
+        run: node scripts/floor-guard.mjs --base "$BASE"
+      - run: python scripts/honesty-check.py
+      - run: ruff check patterns scripts tools
+      - run: pytest patterns scripts tools
+      - run: node --test "scripts/*.test.mjs"
+      - run: ./gradlew :core:build :core:koverVerify :app:assembleDebug :app:assembleRelease :app:lint
+
+      # APK di release non firmato: la firma si fa sul PC dell'autore, mai qui (ADR 0059).
+      - name: permessi dell'APK
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/apkanalyzer" manifest permissions app/build/outputs/apk/release/app-release-unsigned.apk | sort > "$RUNNER_TEMP/permessi"
+          printf '%s\n' android.permission.CAMERA android.permission.VIBRATE | diff - "$RUNNER_TEMP/permessi"
+
+      # --exit-code: senza, lo scanner stampa i problemi ma esce con 0. Le firme delle librerie non libere le scarica da f-droid.org.
+      - name: fdroid scanner
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/fdroidserver-2.4.6.tar.gz" https://files.pythonhosted.org/packages/58/6e/47a66cc5a6d8530e3ffe54ae75a6ea4c203c40a7226d538fbcf00c36300a/fdroidserver-2.4.6.tar.gz
+          echo "7670265ee239665eb8cbaa98839e6e863aca9f2f13a41fd1c26a2cc379e22984  $RUNNER_TEMP/fdroidserver-2.4.6.tar.gz" | sha256sum -c -
+          pipx install "$RUNNER_TEMP/fdroidserver-2.4.6.tar.gz"
+          fdroid scanner --exit-code app/build/outputs/apk/release/app-release-unsigned.apk
+
+  video:
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'release'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330 # 3 video: 44 min 35 s al primo avvio; con quelli di adesso circa 200 min, stima mai provata; massimo di GitHub 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14.6"
+          cache: pip
+          cache-dependency-path: patterns/requirements-dev.txt
+      - run: pip install -r patterns/requirements-dev.txt
+
+      # Build statica di BtbN dell'ultimo giorno di novembre 2026: quelle di fine mese restano due anni.
+      - name: ffmpeg
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/ffmpeg.tar.xz" https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-linux64-gpl-9.1.tar.xz
+          echo "1baa4ab43583a6c9882e7c7e61ed3bf16f8f09254c9a4265d616c30fe1fdf173  $RUNNER_TEMP/ffmpeg.tar.xz" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/ffmpeg"
+          tar -xJf "$RUNNER_TEMP/ffmpeg.tar.xz" -C "$RUNNER_TEMP/ffmpeg" --strip-components=1
+          echo "$RUNNER_TEMP/ffmpeg/bin" >> "$GITHUB_PATH"
+      # Un frame con libx265: controlla che ci sia e stampa la sua versione (gen.py la nasconde con -loglevel error).
+      - run: ffmpeg -hide_banner -f lavfi -i nullsrc=s=64x64 -frames:v 1 -c:v libx265 -f null -
+      - run: python patterns/gen.py --manifest patterns/manifest.json --out out/
+      - run: python patterns/verify.py --manifest patterns/manifest.json out/

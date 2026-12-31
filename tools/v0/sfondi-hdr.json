@@ -1,0 +1,375 @@
+{
+ "schemaVersion": 1,
+ "encoding": "lossless",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24,
+ "blackCode": 64,
+ "leadS": 10,
+ "gapS": 5,
+ "preamble": {
+  "code": 509,
+  "windowPct": 10,
+  "startS": 1.0,
+  "bit0S": 0.4,
+  "bit1S": 0.8,
+  "pauseS": 0.4,
+  "idBits": 4,
+  "versionBits": 4
+ },
+ "sequences": [
+  {
+   "id": 0,
+   "version": 9,
+   "file": "f3-sfondi-1000-nits.mp4",
+   "transfer": "pq",
+   "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(1000,50)",
+   "maxCll": 402,
+   "maxFall": 41,
+   "surround": {
+    "nits": "cambia: vedi surroundNits"
+   },
+   "segments": [
+    {
+     "role": "peakSettle",
+     "code": 431,
+     "nits": 39.857,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 64
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 281,
+     "surroundNits": 4.9908
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 281,
+     "surroundNits": 4.9908
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 281,
+     "surroundNits": 4.9908
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 229,
+     "surroundNits": 2.005
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 167,
+     "surroundNits": 0.5014
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 119,
+     "surroundNits": 0.1017
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 83,
+     "surroundNits": 0.0102
+    },
+    {
+     "role": "peakWhite",
+     "code": 573,
+     "nits": 203.703,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    },
+    {
+     "role": "peakStep",
+     "code": 327,
+     "nits": 10.067,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    },
+    {
+     "role": "peakStep",
+     "code": 450,
+     "nits": 50.188,
+     "windowPct": 10,
+     "durationS": 6,
+     "sustained": false,
+     "surroundCode": 64,
+     "surroundNits": 0.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "leadS": 10,
+  "gapS": 5,
+  "preamble": {"code": 509, "windowPct": 10, "startS": 1.0, "bit0S": 0.4, "bit1S": 0.8, "pauseS": 0.4, "idBits": 4, "versionBits": 4},
+  "sequences": [
+    {
+      "id": 1,
+      "version": 1,
+      "file": "1k-calibrazione-kodi.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(1000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {"role": "shape100", "code": 509, "nits": 99.913, "windowPct": 10, "durationS": 8, "sustained": false},
+        {"role": "anchor203", "code": 573, "nits": 203.703, "windowPct": 10, "durationS": 14, "sustained": false},
+        {"role": "shape400", "code": 636, "nits": 401.455, "windowPct": 10, "durationS": 8, "sustained": false}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "leadS": 10,
+  "gapS": 5,
+  "preamble": {"code": 509, "windowPct": 10, "startS": 1.0, "bit0S": 0.4, "bit1S": 0.8, "pauseS": 0.4, "idBits": 4, "versionBits": 4},
+  "sequences": [
+    {
+      "id": 0,
+      "version": 1,
+      "file": "0-saturazione-sdr.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "surround": {"aplLight": 0.18, "gamma": 2.2},
+      "segments": [
+        {"role": "satSettle", "code": 466, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 466},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424},
+        {"role": "satColor", "color": "rosso", "saturationPct": 100, "code": 204, "cb": 435, "cr": 848, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 473},
+        {"role": "satColor", "color": "ciano", "saturationPct": 100, "code": 581, "cb": 589, "cr": 176, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 438},
+        {"role": "satColor", "color": "magenta", "saturationPct": 50, "code": 486, "cb": 642, "cr": 665, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 460},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424},
+        {"role": "satColor", "color": "verde", "saturationPct": 100, "code": 534, "cb": 253, "cr": 207, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 442},
+        {"role": "satColor", "color": "magenta", "saturationPct": 100, "code": 251, "cb": 771, "cr": 817, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 469},
+        {"role": "satColor", "color": "giallo", "saturationPct": 50, "code": 697, "cb": 344, "cr": 527, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 427},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424},
+        {"role": "satColor", "color": "blu", "saturationPct": 100, "code": 111, "cb": 848, "cr": 481, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 481},
+        {"role": "satColor", "color": "giallo", "saturationPct": 100, "code": 674, "cb": 176, "cr": 543, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 428},
+        {"role": "satColor", "color": "ciano", "saturationPct": 50, "code": 651, "cb": 550, "cr": 344, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 435},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424},
+        {"role": "satColor", "color": "rosso", "saturationPct": 50, "code": 462, "cb": 474, "cr": 680, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 463},
+        {"role": "satColor", "color": "blu", "saturationPct": 50, "code": 416, "cb": 680, "cr": 497, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 470},
+        {"role": "satColor", "color": "verde", "saturationPct": 50, "code": 627, "cb": 382, "cr": 359, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 438},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424},
+        {"role": "satGrey", "code": 392, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 473},
+        {"role": "satWhite", "code": 721, "nits": null, "windowPct": 10, "durationS": 5, "sustained": false, "surroundCode": 424}
+      ]
+    }
+  ]
+}

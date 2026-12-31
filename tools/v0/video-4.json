@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "leadS": 10,
+  "gapS": 5,
+  "preamble": {
+    "code": 509,
+    "windowPct": 10,
+    "startS": 1.0,
+    "bit0S": 0.4,
+    "bit1S": 0.8,
+    "pauseS": 0.4,
+    "idBits": 4,
+    "versionBits": 4
+  },
+  "sequences": [
+    {
+      "id": 4,
+      "version": 1,
+      "file": "4-gamma-sdr.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "segments": [
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 852,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 765,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 677,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 590,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 502,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 414,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 327,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        },
+        {
+          "role": "gammaGrey",
+          "code": 239,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false
+        }
+      ]
+    }
+  ]
+}

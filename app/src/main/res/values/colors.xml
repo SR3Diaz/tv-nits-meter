@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Contrasto su @color/background: text 18,7:1, text_secondary 11,2:1, warning 13,3:1; text su surface 14,4:1,
+         su button 6,9:1 (formula WCAG 2.1). chart_mark su background 5,4:1: per un segno del grafico bastano 3:1. -->
+    <color name="background">#FF121212</color>
+    <color name="text">#FFFFFFFF</color>
+    <color name="text_secondary">#FFC8C8C8</color>
+    <color name="text_disabled">#FF6E6E6E</color>
+    <color name="warning">#FFFFD54F</color>
+    <color name="surface">#FF2A2A2A</color>
+    <color name="button">#FF5A5A5A</color>
+    <!-- Nero all'80%: anche sopra un'immagine bianca text_secondary resta a 7,6:1. -->
+    <color name="preview_cover">#CC000000</color>
+    <color name="chart_mark">#FF338CED</color>
+</resources>

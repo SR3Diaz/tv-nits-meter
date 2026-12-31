@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "sequences": [
+    {
+      "file": "barre-hdr-100.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(10000000,50)",
+      "maxCll": 102,
+      "maxFall": 72,
+      "lowLightPct": 30,
+      "durationS": 120,
+      "flashFrames": 6,
+      "rects": [
+        {"color": "bianco", "box": [16, 0, 544, 1440], "ycc": [509, 512, 512]},
+        {"color": "giallo", "box": [560, 0, 544, 1440], "ycc": [503, 460, 516]},
+        {"color": "ciano", "box": [1104, 0, 544, 1440], "ycc": [482, 526, 460]},
+        {"color": "verde", "box": [1648, 0, 544, 1440], "ycc": [477, 475, 465]},
+        {"color": "magenta", "box": [2192, 0, 544, 1440], "ycc": [441, 549, 559]},
+        {"color": "rosso", "box": [2736, 0, 544, 1440], "ycc": [435, 498, 564]},
+        {"color": "blu", "box": [3280, 0, 544, 1440], "ycc": [414, 564, 508]},
+        {"color": "blu", "box": [16, 1440, 544, 192], "ycc": [414, 564, 508]},
+        {"color": "magenta", "box": [1104, 1440, 544, 192], "ycc": [441, 549, 559]},
+        {"color": "ciano", "box": [2192, 1440, 544, 192], "ycc": [482, 526, 460]},
+        {"color": "bianco", "box": [3280, 1440, 544, 192], "ycc": [509, 512, 512]},
+        {"color": "bianco", "altColor": "blu", "box": [80, 464, 416, 512], "ycc": [509, 512, 512], "alt": [414, 564, 508]},
+        {"color": "ciano", "altColor": "magenta", "box": [1168, 464, 416, 512], "ycc": [482, 526, 460], "alt": [441, 549, 559]},
+        {"color": "magenta", "altColor": "ciano", "box": [2256, 464, 416, 512], "ycc": [441, 549, 559], "alt": [482, 526, 460]},
+        {"color": "blu", "altColor": "bianco", "box": [3344, 464, 416, 512], "ycc": [414, 564, 508], "alt": [509, 512, 512]}
+      ]
+    },
+    {
+      "file": "barre-hdr-203.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(10000000,50)",
+      "maxCll": 205,
+      "maxFall": 145,
+      "lowLightPct": 30,
+      "durationS": 120,
+      "flashFrames": 6,
+      "rects": [
+        {"color": "bianco", "box": [16, 0, 544, 1440], "ycc": [573, 512, 512]},
+        {"color": "giallo", "box": [560, 0, 544, 1440], "ycc": [567, 458, 516]},
+        {"color": "ciano", "box": [1104, 0, 544, 1440], "ycc": [545, 527, 458]},
+        {"color": "verde", "box": [1648, 0, 544, 1440], "ycc": [539, 473, 462]},
+        {"color": "magenta", "box": [2192, 0, 544, 1440], "ycc": [501, 551, 562]},
+        {"color": "rosso", "box": [2736, 0, 544, 1440], "ycc": [495, 497, 566]},
+        {"color": "blu", "box": [3280, 0, 544, 1440], "ycc": [473, 566, 508]},
+        {"color": "blu", "box": [16, 1440, 544, 192], "ycc": [473, 566, 508]},
+        {"color": "magenta", "box": [1104, 1440, 544, 192], "ycc": [501, 551, 562]},
+        {"color": "ciano", "box": [2192, 1440, 544, 192], "ycc": [545, 527, 458]},
+        {"color": "bianco", "box": [3280, 1440, 544, 192], "ycc": [573, 512, 512]},
+        {"color": "bianco", "altColor": "blu", "box": [80, 464, 416, 512], "ycc": [573, 512, 512], "alt": [473, 566, 508]},
+        {"color": "ciano", "altColor": "magenta", "box": [1168, 464, 416, 512], "ycc": [545, 527, 458], "alt": [501, 551, 562]},
+        {"color": "magenta", "altColor": "ciano", "box": [2256, 464, 416, 512], "ycc": [501, 551, 562], "alt": [545, 527, 458]},
+        {"color": "blu", "altColor": "bianco", "box": [3344, 464, 416, 512], "ycc": [473, 566, 508], "alt": [573, 512, 512]}
+      ]
+    }
+  ]
+}

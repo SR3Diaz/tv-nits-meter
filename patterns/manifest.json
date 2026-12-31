@@ -1,0 +1,1341 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "leadS": 10,
+  "gapS": 5,
+  "preamble": {
+    "code": 509,
+    "windowPct": 10,
+    "startS": 1.0,
+    "bit0S": 0.4,
+    "bit1S": 0.8,
+    "pauseS": 0.4,
+    "idBits": 4,
+    "versionBits": 4
+  },
+  "sequences": [
+    {
+      "id": 1,
+      "version": 1,
+      "file": "1-calibrazione.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(10000000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {
+          "role": "shape100",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "anchor203",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 14,
+          "sustained": false
+        },
+        {
+          "role": "shape400",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "version": 1,
+      "file": "2-misura-hdr10.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(100000000,50)",
+      "maxCll": 10000,
+      "maxFall": 10000,
+      "segments": [
+        {
+          "role": "midtoneCheck",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 1,
+          "durationS": 10,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 2,
+          "durationS": 12.5,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 5,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 32,
+          "sustained": true
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 25,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 50,
+          "durationS": 10,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 100,
+          "durationS": 32,
+          "sustained": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "version": 1,
+      "file": "3-misura-sdr.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "segments": [
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 1,
+          "durationS": 10,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 2,
+          "durationS": 12.5,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 5,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 32,
+          "sustained": true
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 25,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 50,
+          "durationS": 10,
+          "sustained": false
+        },
+        {
+          "role": "window",
+          "code": 940,
+          "nits": null,
+          "windowPct": 100,
+          "durationS": 32,
+          "sustained": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "version": 1,
+      "file": "5-scala-pq-m1000.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(10000000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "version": 1,
+      "file": "6-scala-pq-m10000.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(100000000,50)",
+      "maxCll": 10000,
+      "maxFall": 10000,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "version": 1,
+      "file": "7-scala-pq-m700.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(7000000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "version": 1,
+      "file": "8-scala-pq-m4000.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(40000000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "version": 1,
+      "file": "9-scala-pq-m10000-cll402.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(100000000,50)",
+      "maxCll": 402,
+      "maxFall": 41,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "version": 1,
+      "file": "10-scala-pq-m1000-cll10000.mp4",
+      "transfer": "pq",
+      "masterDisplay": "G(8500,39850)B(6550,2300)R(35400,14600)WP(15635,16450)L(10000000,50)",
+      "maxCll": 10000,
+      "maxFall": 10000,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "version": 1,
+      "file": "11-scala-pq-sconosciuti.mp4",
+      "transfer": "pq",
+      "masterDisplay": null,
+      "maxCll": 0,
+      "maxFall": 0,
+      "segments": [
+        {
+          "role": "pqStep",
+          "code": 509,
+          "nits": 99.913,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 573,
+          "nits": 203.703,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 609,
+          "nits": 300.801,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 636,
+          "nits": 401.455,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 657,
+          "nits": 501.652,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 674,
+          "nits": 600.293,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 689,
+          "nits": 702.962,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 701,
+          "nits": 797.385,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 723,
+          "nits": 1004.192,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 789,
+          "nits": 2003.693,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 855,
+          "nits": 4014.718,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false
+        },
+        {
+          "role": "pqStep",
+          "code": 940,
+          "nits": 10000.0,
+          "windowPct": 10,
+          "durationS": 10.5,
+          "sustained": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "version": 1,
+      "file": "12-gamma-sdr-apl.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "surround": {
+        "aplLight": 0.18,
+        "gamma": 2.2
+      },
+      "segments": [
+        {
+          "role": "gammaSettle",
+          "code": 466,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 466
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 852,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 388
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 765,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 413
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 677,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 433
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 590,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 449
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 502,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 462
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 414,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 471
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 327,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 478
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaGrey",
+          "code": 239,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 482
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        },
+        {
+          "role": "gammaBlack",
+          "code": 64,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 486
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 355
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "version": 2,
+      "file": "12-gamma-sdr-h264.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "surround": {
+        "aplLight": 0.18,
+        "gamma": 2.2
+      },
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "segments": [
+        {
+          "role": "gammaSettle",
+          "code": 464,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 464
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 852,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 388
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 764,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 412
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 676,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 432
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 588,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 448
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 504,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 460
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 416,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 472
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 328,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 476
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaGrey",
+          "code": 240,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 484
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        },
+        {
+          "role": "gammaBlack",
+          "code": 64,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 8,
+          "sustained": false,
+          "surroundCode": 484
+        },
+        {
+          "role": "gammaWhite",
+          "code": 940,
+          "nits": null,
+          "windowPct": 10,
+          "durationS": 5,
+          "sustained": false,
+          "surroundCode": 356
+        }
+      ]
+    }
+  ]
+}

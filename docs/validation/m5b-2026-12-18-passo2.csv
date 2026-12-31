@@ -1,0 +1,196 @@
+# schemaVersion=1
+# k_film=0.0185913
+# k_filmmaker=0.0187033
+capture,video,mode,role,code,nits_nominal,exposure_ns,valid,frames,frac_median,cv,s_patch,nits_est,ratio_white,gamma_point
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,13,13,0.15686,0.00042,18027.56,335.155,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,14,14,0.62626,0.00046,18027.56,335.155,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,13,1.00000,,18027.56,335.155,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,852,,8333000,26,26,0.12282,0.00036,14163.65,263.320,0.78551,2.2804
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,852,,33333000,26,26,0.49332,0.00040,14163.65,263.320,0.78551,2.2804
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,852,,133333000,0,26,1.00000,,14163.65,263.320,0.78551,2.2804
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,14,14,0.15697,0.00046,18034.60,335.286,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,13,13,0.62627,0.00046,18034.60,335.286,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,13,1.00000,,18034.60,335.286,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,765,,8333000,26,26,0.08938,0.00040,10320.97,191.880,0.57236,2.5037
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,765,,33333000,26,26,0.36001,0.00034,10320.97,191.880,0.57236,2.5037
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,765,,133333000,0,26,1.00000,,10320.97,191.880,0.57236,2.5037
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15688,0.00032,18029.72,335.195,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,15,15,0.62611,0.00031,18029.72,335.195,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,14,1.00000,,18029.72,335.195,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,677,,8333000,25,25,0.06293,0.00034,7258.07,134.937,0.40264,2.5482
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,677,,33333000,26,26,0.25283,0.00030,7258.07,134.937,0.40264,2.5482
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,677,,133333000,0,25,0.96205,,7258.07,134.937,0.40264,2.5482
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15678,0.00050,18022.42,335.059,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,15,15,0.62612,0.00043,18022.42,335.059,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,14,1.00000,,18022.42,335.059,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,590,,8333000,24,24,0.04289,0.00045,4928.88,91.634,0.27347,2.5419
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,590,,33333000,24,24,0.17161,0.00037,4928.88,91.634,0.27347,2.5419
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,590,,133333000,23,23,0.68327,0.00029,4928.88,91.634,0.27347,2.5419
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15679,0.00034,18024.04,335.090,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,15,15,0.62610,0.00034,18024.04,335.090,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,14,1.00000,,18024.04,335.090,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,502,,8333000,0,25,0.02696,,3083.92,57.334,0.17109,2.5472
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,502,,33333000,25,25,0.10688,0.00062,3083.92,57.334,0.17109,2.5472
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,502,,133333000,25,25,0.43021,0.00054,3083.92,57.334,0.17109,2.5472
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15687,0.00038,18026.98,335.144,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,15,15,0.62603,0.00032,18026.98,335.144,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,14,1.00000,,18026.98,335.144,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,414,,8333000,0,25,0.01618,,1832.10,34.061,0.10164,2.4920
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,414,,33333000,25,25,0.06358,0.00125,1832.10,34.061,0.10164,2.4920
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,414,,133333000,24,24,0.25549,0.00145,1832.10,34.061,0.10164,2.4920
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15676,0.00047,18022.33,335.058,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,15,15,0.62609,0.00042,18022.33,335.058,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,14,1.00000,,18022.33,335.058,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,327,,8333000,0,26,0.00806,,911.06,16.938,0.05055,2.4807
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,327,,33333000,26,26,0.03179,0.00209,911.06,16.938,0.05055,2.4807
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,327,,133333000,25,25,0.12659,0.00165,911.06,16.938,0.05055,2.4807
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,14,14,0.15681,0.00033,18025.08,335.109,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,14,14,0.62620,0.00035,18025.08,335.109,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,13,1.00000,,18025.08,335.109,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,239,,8333000,0,26,0.00328,,371.50,6.907,0.02061,2.4102
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,239,,33333000,0,26,0.01314,,371.50,6.907,0.02061,2.4102
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaGrey,239,,133333000,25,25,0.05171,0.00215,371.50,6.907,0.02061,2.4102
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,8333000,15,15,0.15689,0.00032,18022.06,335.053,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,33333000,16,16,0.62619,0.00222,18022.06,335.053,,
+gamma-22-200,4,Gioco via Xbox; BT.1886 0; Luminosità 28,gammaWhite,940,,133333000,0,15,1.00000,,18022.06,335.053,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,12,12,0.10836,0.00082,12512.44,232.622,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,12,12,0.43627,0.00064,12512.44,232.622,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,11,1.00000,,12512.44,232.622,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,852,,8333000,26,26,0.08189,0.00036,9459.03,175.855,0.75588,2.6436
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,852,,33333000,26,26,0.33002,0.00029,9459.03,175.855,0.75588,2.6436
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,852,,133333000,0,25,0.99970,,9459.03,175.855,0.75588,2.6436
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,15,15,0.10844,0.00071,12515.53,232.679,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,15,15,0.43630,0.00079,12515.53,232.679,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,15,1.00000,,12515.53,232.679,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,765,,8333000,23,23,0.05820,0.00028,6707.19,124.695,0.53594,2.7988
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,765,,33333000,23,23,0.23352,0.00031,6707.19,124.695,0.53594,2.7988
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,765,,133333000,0,22,0.91603,,6707.19,124.695,0.53594,2.7988
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,14,14,0.10840,0.00081,12514.09,232.653,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,13,13,0.43635,0.00053,12514.09,232.653,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,13,1.00000,,12514.09,232.653,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,677,,8333000,26,26,0.03883,0.00039,4462.01,82.954,0.35658,2.8885
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,677,,33333000,26,26,0.15517,0.00038,4462.01,82.954,0.35658,2.8885
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,677,,133333000,26,26,0.61971,0.00040,4462.01,82.954,0.35658,2.8885
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,15,15,0.10838,0.00064,12512.95,232.632,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,15,15,0.43628,0.00050,12512.95,232.632,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12512.95,232.632,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,590,,8333000,0,24,0.02471,,2821.71,52.459,0.22547,2.9203
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,590,,33333000,24,24,0.09775,0.00087,2821.71,52.459,0.22547,2.9203
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,590,,133333000,24,24,0.39382,0.00089,2821.71,52.459,0.22547,2.9203
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,15,15,0.10845,0.00074,12516.29,232.694,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,15,15,0.43623,0.00071,12516.29,232.694,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12516.29,232.694,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,502,,8333000,0,26,0.01395,,1578.83,29.352,0.12612,2.9871
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,502,,33333000,26,26,0.05480,0.00121,1578.83,29.352,0.12612,2.9871
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,502,,133333000,25,25,0.21982,0.00031,1578.83,29.352,0.12612,2.9871
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,14,14,0.10844,0.00079,12519.96,232.762,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,14,14,0.43646,0.00061,12519.96,232.762,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12519.96,232.762,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,414,,8333000,0,25,0.00735,,829.91,15.429,0.06627,2.9583
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,414,,33333000,0,26,0.02903,,829.91,15.429,0.06627,2.9583
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,414,,133333000,26,26,0.11535,0.00067,829.91,15.429,0.06627,2.9583
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,14,14,0.10846,0.00056,12526.03,232.875,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,15,15,0.43677,0.00061,12526.03,232.875,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12526.03,232.875,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,327,,8333000,0,25,0.00315,,357.12,6.639,0.02850,2.9569
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,327,,33333000,0,26,0.01266,,357.12,6.639,0.02850,2.9569
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,327,,133333000,25,25,0.04982,0.00614,357.12,6.639,0.02850,2.9569
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,14,14,0.10857,0.00057,12531.72,232.980,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,13,13,0.43687,0.00067,12531.72,232.980,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12531.72,232.980,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,239,,8333000,0,25,0.00115,,,,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,239,,33333000,0,25,0.00463,,,,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaGrey,239,,133333000,0,24,0.01846,,,,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,8333000,15,15,0.10854,0.00055,12530.94,232.966,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,33333000,14,14,0.43706,0.00059,12530.94,232.966,,
+gamma-24-160,4,Gioco via Xbox; BT.1886 -2; Luminosità 20,gammaWhite,940,,133333000,0,14,1.00000,,12530.94,232.966,,
+r3-film-v1,1,Film da USB,shape100,509,99.913,8333000,26,26,0.04765,0.00297,5462.34,101.552,,
+r3-film-v1,1,Film da USB,shape100,509,99.913,33333000,26,26,0.19068,0.00268,5462.34,101.552,,
+r3-film-v1,1,Film da USB,shape100,509,99.913,133333000,0,25,0.75686,,5462.34,101.552,,
+r3-film-v1,1,Film da USB,anchor203,573,203.703,8333000,48,48,0.09361,0.00214,10956.92,203.703,,
+r3-film-v1,1,Film da USB,anchor203,573,203.703,33333000,49,49,0.37720,0.00224,10956.92,203.703,,
+r3-film-v1,1,Film da USB,anchor203,573,203.703,133333000,0,48,1.00000,,10956.92,203.703,,
+r3-film-v1,1,Film da USB,shape400,636,401.455,8333000,26,26,0.19023,0.00256,21738.29,404.142,,
+r3-film-v1,1,Film da USB,shape400,636,401.455,33333000,0,26,0.75356,,21738.29,404.142,,
+r3-film-v1,1,Film da USB,shape400,636,401.455,133333000,0,26,1.00000,,21738.29,404.142,,
+r3-film-v6,6,Film da USB,pqStep,509,99.913,8333000,26,26,0.04613,0.00257,5304.68,98.621,,
+r3-film-v6,6,Film da USB,pqStep,509,99.913,33333000,27,27,0.18541,0.00242,5304.68,98.621,,
+r3-film-v6,6,Film da USB,pqStep,509,99.913,133333000,0,26,0.73736,,5304.68,98.621,,
+r3-film-v6,6,Film da USB,pqStep,573,203.703,8333000,34,34,0.08580,0.00249,10092.07,187.624,,
+r3-film-v6,6,Film da USB,pqStep,573,203.703,33333000,35,35,0.34592,0.00249,10092.07,187.624,,
+r3-film-v6,6,Film da USB,pqStep,573,203.703,133333000,0,35,0.99973,,10092.07,187.624,,
+r3-film-v6,6,Film da USB,pqStep,609,300.801,8333000,25,25,0.12265,0.00284,14069.94,261.578,,
+r3-film-v6,6,Film da USB,pqStep,609,300.801,33333000,26,26,0.49275,0.00251,14069.94,261.578,,
+r3-film-v6,6,Film da USB,pqStep,609,300.801,133333000,0,25,1.00000,,14069.94,261.578,,
+r3-film-v6,6,Film da USB,pqStep,636,401.455,8333000,35,35,0.15119,0.00231,17679.58,328.686,,
+r3-film-v6,6,Film da USB,pqStep,636,401.455,33333000,35,35,0.60411,0.00235,17679.58,328.686,,
+r3-film-v6,6,Film da USB,pqStep,636,401.455,133333000,0,35,1.00000,,17679.58,328.686,,
+r3-film-v6,6,Film da USB,pqStep,657,501.652,8333000,26,26,0.18348,0.00322,20976.73,389.984,,
+r3-film-v6,6,Film da USB,pqStep,657,501.652,33333000,0,25,0.73039,,20976.73,389.984,,
+r3-film-v6,6,Film da USB,pqStep,657,501.652,133333000,0,25,1.00000,,20976.73,389.984,,
+r3-film-v6,6,Film da USB,pqStep,674,600.293,8333000,33,33,0.20207,0.00265,23636.62,439.435,,
+r3-film-v6,6,Film da USB,pqStep,674,600.293,33333000,0,34,0.80024,,23636.62,439.435,,
+r3-film-v6,6,Film da USB,pqStep,674,600.293,133333000,0,34,1.00000,,23636.62,439.435,,
+r3-film-v6,6,Film da USB,pqStep,689,702.962,8333000,26,26,0.23126,0.00280,26461.57,491.954,,
+r3-film-v6,6,Film da USB,pqStep,689,702.962,33333000,0,26,0.90549,,26461.57,491.954,,
+r3-film-v6,6,Film da USB,pqStep,689,702.962,133333000,0,25,1.00000,,26461.57,491.954,,
+r3-film-v6,6,Film da USB,pqStep,701,797.385,8333000,35,35,0.24184,0.00255,28312.89,526.372,,
+r3-film-v6,6,Film da USB,pqStep,701,797.385,33333000,0,35,0.93318,,28312.89,526.372,,
+r3-film-v6,6,Film da USB,pqStep,701,797.385,133333000,0,34,1.00000,,28312.89,526.372,,
+r3-film-v6,6,Film da USB,pqStep,723,1004.192,8333000,26,26,0.27962,0.00220,31965.06,594.271,,
+r3-film-v6,6,Film da USB,pqStep,723,1004.192,33333000,0,26,0.98437,,31965.06,594.271,,
+r3-film-v6,6,Film da USB,pqStep,723,1004.192,133333000,0,25,1.00000,,31965.06,594.271,,
+r3-film-v6,6,Film da USB,pqStep,789,2003.693,8333000,35,35,0.33947,0.00192,39503.43,734.419,,
+r3-film-v6,6,Film da USB,pqStep,789,2003.693,33333000,0,35,0.99952,,39503.43,734.419,,
+r3-film-v6,6,Film da USB,pqStep,789,2003.693,133333000,0,35,1.00000,,39503.43,734.419,,
+r3-film-v6,6,Film da USB,pqStep,855,4014.718,8333000,26,26,0.39977,0.00199,45902.62,853.388,,
+r3-film-v6,6,Film da USB,pqStep,855,4014.718,33333000,0,26,1.00000,,45902.62,853.388,,
+r3-film-v6,6,Film da USB,pqStep,855,4014.718,133333000,0,26,1.00000,,45902.62,853.388,,
+r3-film-v6,6,Film da USB,pqStep,940,10000.0,8333000,35,35,0.45975,0.00024,52865.58,982.838,,
+r3-film-v6,6,Film da USB,pqStep,940,10000.0,33333000,0,35,1.00000,,52865.58,982.838,,
+r3-film-v6,6,Film da USB,pqStep,940,10000.0,133333000,0,34,1.00000,,52865.58,982.838,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape100,509,99.913,8333000,26,26,0.04726,0.00265,5428.33,101.528,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape100,509,99.913,33333000,27,27,0.18990,0.00241,5428.33,101.528,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape100,509,99.913,133333000,0,26,0.75270,,5428.33,101.528,,
+r3-filmmaker-v1,1,Filmmaker da USB,anchor203,573,203.703,8333000,49,49,0.09305,0.00231,10891.26,203.703,,
+r3-filmmaker-v1,1,Filmmaker da USB,anchor203,573,203.703,33333000,49,49,0.37494,0.00222,10891.26,203.703,,
+r3-filmmaker-v1,1,Filmmaker da USB,anchor203,573,203.703,133333000,0,48,1.00000,,10891.26,203.703,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape400,636,401.455,8333000,26,26,0.18873,0.00248,21596.34,403.924,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape400,636,401.455,33333000,0,26,0.74921,,21596.34,403.924,,
+r3-filmmaker-v1,1,Filmmaker da USB,shape400,636,401.455,133333000,0,26,1.00000,,21596.34,403.924,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,509,99.913,8333000,25,25,0.04559,0.00311,5271.21,98.589,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,509,99.913,33333000,26,26,0.18391,0.00268,5271.21,98.589,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,509,99.913,133333000,0,25,0.73115,,5271.21,98.589,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,573,203.703,8333000,36,36,0.08524,0.00248,10026.68,187.532,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,573,203.703,33333000,35,35,0.34364,0.00252,10026.68,187.532,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,573,203.703,133333000,0,35,0.99962,,10026.68,187.532,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,609,300.801,8333000,26,26,0.12197,0.00330,13986.09,261.587,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,609,300.801,33333000,25,25,0.49127,0.00281,13986.09,261.587,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,609,300.801,133333000,0,25,1.00000,,13986.09,261.587,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,636,401.455,8333000,35,35,0.15026,0.00231,17567.00,328.562,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,636,401.455,33333000,35,35,0.60042,0.00228,17567.00,328.562,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,636,401.455,133333000,0,34,1.00000,,17567.00,328.562,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,657,501.652,8333000,25,25,0.18236,0.00282,20838.27,389.745,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,657,501.652,33333000,0,26,0.72439,,20838.27,389.745,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,657,501.652,133333000,0,25,1.00000,,20838.27,389.745,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,674,600.293,8333000,35,35,0.20082,0.00254,23500.41,439.536,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,674,600.293,33333000,0,34,0.79548,,23500.41,439.536,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,674,600.293,133333000,0,34,1.00000,,23500.41,439.536,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,689,702.962,8333000,26,26,0.22969,0.00237,26279.95,491.523,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,689,702.962,33333000,0,26,0.90030,,26279.95,491.523,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,689,702.962,133333000,0,25,1.00000,,26279.95,491.523,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,701,797.385,8333000,33,33,0.24024,0.00254,28098.96,525.544,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,701,797.385,33333000,0,33,0.92941,,28098.96,525.544,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,701,797.385,133333000,0,32,1.00000,,28098.96,525.544,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,723,1004.192,8333000,24,24,0.27751,0.00281,31781.89,594.428,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,723,1004.192,33333000,0,25,0.98332,,31781.89,594.428,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,723,1004.192,133333000,0,25,1.00000,,31781.89,594.428,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,789,2003.693,8333000,34,34,0.33745,0.00231,39247.56,734.060,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,789,2003.693,33333000,0,34,0.99938,,39247.56,734.060,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,789,2003.693,133333000,0,33,1.00000,,39247.56,734.060,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,855,4014.718,8333000,25,25,0.39866,0.00196,45624.96,853.339,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,855,4014.718,33333000,0,26,1.00000,,45624.96,853.339,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,855,4014.718,133333000,0,25,1.00000,,45624.96,853.339,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,940,10000.0,8333000,33,33,0.45713,0.00018,52560.80,983.063,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,940,10000.0,33333000,0,34,1.00000,,52560.80,983.063,,
+r3-filmmaker-v6,6,Filmmaker da USB,pqStep,940,10000.0,133333000,0,33,1.00000,,52560.80,983.063,,

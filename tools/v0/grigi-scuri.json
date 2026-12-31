@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "encoding": "lossless",
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "blackCode": 64,
+  "leadS": 10,
+  "gapS": 5,
+  "preamble": {"code": 509, "windowPct": 10, "startS": 5.0, "bit0S": 0.4, "bit1S": 0.8, "pauseS": 2.0, "idBits": 0, "versionBits": 0},
+  "sequences": [
+    {
+      "id": 0,
+      "version": 0,
+      "file": "0-grigi-scuri-sdr.mp4",
+      "transfer": "bt709",
+      "masterDisplay": null,
+      "maxCll": null,
+      "maxFall": null,
+      "surround": {"aplLight": 0.18, "gamma": 2.2},
+      "segments": [
+        {"role": "gammaSettle", "code": 466, "nits": null, "windowPct": 10, "durationS": 8, "sustained": false, "surroundCode": 466},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355},
+        {"role": "gammaGrey", "code": 414, "nits": null, "windowPct": 10, "durationS": 16, "sustained": false, "surroundCode": 471},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355},
+        {"role": "gammaGrey", "code": 239, "nits": null, "windowPct": 10, "durationS": 16, "sustained": false, "surroundCode": 482},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355},
+        {"role": "gammaGrey", "code": 152, "nits": null, "windowPct": 10, "durationS": 16, "sustained": false, "surroundCode": 485},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355},
+        {"role": "gammaGrey", "code": 108, "nits": null, "windowPct": 10, "durationS": 16, "sustained": false, "surroundCode": 485},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355},
+        {"role": "gammaBlack", "code": 64, "nits": null, "windowPct": 10, "durationS": 16, "sustained": false, "surroundCode": 486},
+        {"role": "gammaWhite", "code": 940, "nits": null, "windowPct": 10, "durationS": 10, "sustained": false, "surroundCode": 355}
+      ]
+    }
+  ]
+}

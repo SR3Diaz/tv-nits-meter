@@ -1,0 +1,268 @@
+{
+ "schemaVersion": 1,
+ "encoding": "lossless",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24,
+ "blackCode": 64,
+ "leadS": 10,
+ "gapS": 5,
+ "preamble": {
+  "code": 509,
+  "windowPct": 10,
+  "startS": 1.0,
+  "bit0S": 0.4,
+  "bit1S": 0.8,
+  "pauseS": 0.4,
+  "idBits": 4,
+  "versionBits": 4
+ },
+ "sequences": [
+  {
+   "id": 0,
+   "version": 8,
+   "file": "0-saturazione-sdr-h264.mp4",
+   "transfer": "bt709",
+   "masterDisplay": null,
+   "maxCll": null,
+   "maxFall": null,
+   "surround": {
+    "aplLight": 0.18,
+    "gamma": 2.2
+   },
+   "segments": [
+    {
+     "role": "satSettle",
+     "code": 464,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 464
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    },
+    {
+     "role": "satColor",
+     "color": "rosso",
+     "saturationPct": 100,
+     "code": 204,
+     "cb": 436,
+     "cr": 848,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 472
+    },
+    {
+     "role": "satColor",
+     "color": "ciano",
+     "saturationPct": 100,
+     "code": 580,
+     "cb": 588,
+     "cr": 176,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 440
+    },
+    {
+     "role": "satColor",
+     "color": "magenta",
+     "saturationPct": 50,
+     "code": 484,
+     "cb": 644,
+     "cr": 664,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 460
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    },
+    {
+     "role": "satColor",
+     "color": "verde",
+     "saturationPct": 100,
+     "code": 532,
+     "cb": 256,
+     "cr": 208,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 440
+    },
+    {
+     "role": "satColor",
+     "color": "magenta",
+     "saturationPct": 100,
+     "code": 252,
+     "cb": 768,
+     "cr": 816,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 468
+    },
+    {
+     "role": "satColor",
+     "color": "giallo",
+     "saturationPct": 50,
+     "code": 696,
+     "cb": 344,
+     "cr": 528,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 428
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    },
+    {
+     "role": "satColor",
+     "color": "blu",
+     "saturationPct": 100,
+     "code": 112,
+     "cb": 848,
+     "cr": 480,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 480
+    },
+    {
+     "role": "satColor",
+     "color": "giallo",
+     "saturationPct": 100,
+     "code": 672,
+     "cb": 176,
+     "cr": 544,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 428
+    },
+    {
+     "role": "satColor",
+     "color": "ciano",
+     "saturationPct": 50,
+     "code": 652,
+     "cb": 548,
+     "cr": 344,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 436
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    },
+    {
+     "role": "satColor",
+     "color": "rosso",
+     "saturationPct": 50,
+     "code": 460,
+     "cb": 476,
+     "cr": 680,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 464
+    },
+    {
+     "role": "satColor",
+     "color": "blu",
+     "saturationPct": 50,
+     "code": 416,
+     "cb": 680,
+     "cr": 496,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 472
+    },
+    {
+     "role": "satColor",
+     "color": "verde",
+     "saturationPct": 50,
+     "code": 624,
+     "cb": 384,
+     "cr": 360,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 440
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    },
+    {
+     "role": "satGrey",
+     "code": 392,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 8,
+     "sustained": false,
+     "surroundCode": 472
+    },
+    {
+     "role": "satWhite",
+     "code": 720,
+     "nits": null,
+     "windowPct": 10,
+     "durationS": 5,
+     "sustained": false,
+     "surroundCode": 424
+    }
+   ],
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080
+  }
+ ]
+}

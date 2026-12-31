@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Controllo gamma TV</string>
+    <string name="camera_needed">Senza la fotocamera l\'app non può misurare.</string>
+    <string name="grant_camera">Consenti la fotocamera</string>
+    <string name="open_settings">Apri le impostazioni dell\'app</string>
+    <string name="camera_error">Impossibile leggere le fotocamere: %1$s</string>
+    <string name="eligible">✓ Questo telefono è compatibile</string>
+    <string name="not_eligible">✗ Questo telefono non può misurare: nessuna fotocamera posteriore ha RAW, controllo manuale, mosaico Bayer e pose fino a 133 ms. Cosa manca è nei dettagli della fotocamera, qui sotto.</string>
+    <string name="report">Segnala questo telefono su GitHub</string>
+    <string name="report_note">Aprendo la pagina, marca, modello, versione di Android e dati della fotocamera vengono già mandati a GitHub, prima dell\'invio. Puoi leggerli prima nei dettagli della fotocamera, qui sotto.</string>
+    <string name="copy">Copia i dati della fotocamera</string>
+    <string name="copied">Copiato</string>
+    <string name="body_in_clipboard">La segnalazione è troppo lunga per il link: è negli appunti, incollala nella issue.</string>
+    <string name="no_browser">Nessun browser può aprire il link: usa «Copia i dati della fotocamera».</string>
+    <string name="new_tv">Nuova TV</string>
+    <string name="tv_name_hint">Per esempio Soggiorno</string>
+    <string name="tv_brand">Marca</string>
+    <string name="add">Aggiungi</string>
+    <string name="cancel">Annulla</string>
+    <string name="tv_name_empty">Scrivi un nome per la TV.</string>
+    <string name="tvs_unreadable">L\'elenco delle TV non si legge (file più nuovo o rovinato): l\'app non lo sovrascrive.</string>
+    <string name="tvs_not_saved">Non è stato possibile salvare l\'elenco delle TV.</string>
+    <string name="no_tv">Aggiungi prima una TV.</string>
+    <string name="session_none">Nessuna calibrazione in questa sessione: calibra prima di misurare. Una calibrazione vale solo finché il telefono non si sposta.</string>
+    <string name="session_ok">Calibrazione della sessione: OK (%1$s). Non spostare il telefono.</string>
+    <string name="session_rejected">Ultima calibrazione rifiutata. %1$s</string>
+    <string name="calibrate">Calibra (1-calibrazione.mp4)</string>
+    <string name="picture_mode_label">Modalità della TV che misuri</string>
+    <string name="calibrate_first">Prima calibra: Misura e Controllo si accendono dopo una calibrazione riuscita.</string>
+    <string name="picture_mode_hint">Modalità misurata, per esempio Film</string>
+    <string name="picture_mode_empty">Scrivi la modalità che stai misurando.</string>
+    <string name="measure">Misura</string>
+    <string name="measure_gamma">Misura la gamma</string>
+    <string name="cross_check">Controllo con schermo di riferimento</string>
+    <string name="reference_nits_hint">Luminanza del bianco dello schermo di riferimento, in nits</string>
+    <string name="reference_source">Da dove viene il valore</string>
+    <string name="reference_nits_invalid">Scrivi un numero di nits maggiore di zero, senza il punto delle migliaia: per esempio 1000 o 250,5.</string>
+    <string name="start">Avvia</string>
+
+    <string-array name="brand_names">
+        <item>Samsung</item>
+        <item>LG</item>
+        <item>Sony</item>
+        <item>TCL</item>
+        <item>Hisense</item>
+        <item>Philips</item>
+        <item>Panasonic</item>
+        <item>Altra marca</item>
+    </string-array>
+    <string-array name="provenance_names">
+        <item>Strumento di misura</item>
+        <item>Report di fabbrica</item>
+        <item>Scheda tecnica</item>
+    </string-array>
+
+    <string name="run_calibration">Calibrazione</string>
+    <string name="run_measurement">Misura %1$s, modalità %2$s</string>
+    <string name="run_cross_check">Controllo con schermo di riferimento</string>
+    <string name="checklist_samsung">Con 1-calibrazione.mp4 in pausa sulla TV:\n• modalità Film (non Filmmaker: sul QN90A sfarfalla e la calibrazione fallisce)\n• HDR Tone Mapping su Statico o Off\n• Contrast Enhancer Off\n• ST.2084 a 0\n• Luminosità al massimo\n• Risparmio energetico e sensore di luce ambientale Off</string>
+    <string name="checklist_generic">Con 1-calibrazione.mp4 in pausa sulla TV:\n• modalità Film o Cinema\n• tone mapping dinamico spento\n• luminosità al massimo\n• risparmio energetico e sensore di luce spenti\n• su OLED il limitatore di luminosità statica (ASBL) spento, se si può</string>
+    <string name="checklist_confirm">Ho seguito la lista di controllo</string>
+    <string name="photosensitivity">I video contengono lampi, al massimo 1,25 al secondo. Se soffri di epilessia fotosensibile, non guardare la TV mentre scorrono.</string>
+    <string name="video_duration">Riporta il video all\'inizio. Premi Avvia qui, poi Play sulla TV. La cattura si ferma da sola dopo %1$d s; Ferma la chiude prima.</string>
+    <string name="no_move">Non spostare il telefono: la misura usa la calibrazione di questa sessione.</string>
+    <string name="cross_hint">Appoggia il telefono con il distanziale sullo schermo bianco del display di riferimento. La cattura dura %1$d s.</string>
+    <string name="aim_hint">Il rettangolo giallo è la zona di misura: deve stare tutto dentro il rettangolo luminoso della TV.</string>
+    <string name="start_capture">Avvia la cattura</string>
+    <string name="stop_capture">Ferma</string>
+    <string name="capture_running">In cattura. Frame: %1$d. Premi Play sulla TV.</string>
+    <string name="cross_running">In cattura. Frame: %1$d.</string>
+    <string name="hint_saturating">Saturo: anche l\'esposizione più breve è troppo luminosa.</string>
+    <string name="hint_off_center">Fuori centro: la zona di misura non è tutta dentro la finestra.</string>
+    <string name="capture_not_saved">Cattura finita (%1$s), ma il file non si è potuto salvare.</string>
+
+    <string name="results_calibration">Calibrazione</string>
+    <string name="results_measurement">Misura %1$s, modalità %2$s</string>
+    <string name="results_cross_check">Controllo con schermo di riferimento</string>
+    <string name="outcome">Esito: %1$s</string>
+    <string name="kind_measured">misurato</string>
+    <string name="kind_estimated">stimato</string>
+    <string name="ratio_203_100">Rapporto 203/100: %1$s</string>
+    <string name="ratio_400_203">Rapporto 400/203: %1$s</string>
+    <string name="c_value">Mezzitoni c: %1$s</string>
+    <string name="c_missing">Mezzitoni c non disponibile. %1$s</string>
+    <string name="warning_c_changed">Ricalibra: in questa modalità c si è spostato di oltre il 5 per cento dalla prima misura. Può essere cambiato il telefono, la TV o le sue impostazioni.</string>
+    <string name="warning_spectrum">spettro diverso dalla calibrazione</string>
+    <string name="spectrum_explain">Il colore di questa finestra è diverso da quello della calibrazione, quindi il numero è meno sicuro. Non serve fare niente.</string>
+    <string name="window">Finestra %1$d%%</string>
+    <string name="peak">Picco: %1$s · rapporto %2$s</string>
+    <string name="sustained">Sustained: %1$s · rapporto %2$s</string>
+    <string name="why">Perché questo numero?</string>
+    <string name="why_text">Ogni rapporto confronta una finestra con il rettangolo a %1$s nits della calibrazione di questa sessione, con il telefono mai spostato: è misurato. I nits sono stimati: rapporto × %1$s, validi solo se la TV mostra %1$s nits correttamente nella modalità della calibrazione.</string>
+    <string name="why_example">Esempio: %1$s × %2$s = %3$s nits.</string>
+    <string name="dispersion">Rapporto di picco tra sessioni, finestra %1$d%%: (max − min) / media = %2$s</string>
+    <string name="frames_info">Catture fallite: %1$d, frame persi: %2$d. Calibrazione: %3$s. File: %4$s</string>
+    <string name="cross_result">Dichiarati: %1$s nits (%2$s). App: %3$s. Disaccordo tra ancore, compresa la differenza di spettro: %4$s</string>
+    <string name="export">Esporta CSV</string>
+    <string name="exported">File esportato</string>
+    <string name="export_failed">Esportazione non riuscita</string>
+    <string name="file_unreadable">Il file non si legge.</string>
+    <string name="old_format">Formato vecchio, non confrontabile: questo file viene da una versione precedente dell\'app e non si legge. Puoi ancora esportarlo.</string>
+    <string name="old_format_files">File in formato vecchio, non confrontabili, lasciati fuori dal confronto tra sessioni e dal controllo di c: %1$d</string>
+
+    <string name="reason_interrotta">Interrotta (l\'app è andata in pausa o la schermata è stata ricreata)</string>
+    <string name="reason_camera_errore">Problema della fotocamera</string>
+    <string name="reason_calibrazione_assente">Nessuna calibrazione in questa sessione</string>
+    <string name="reason_video_non_valido">Video sbagliato per il pulsante premuto, o video sconosciuto</string>
+    <string name="reason_sincronia_persa">L\'app non ha riconosciuto tutte le parti del video</string>
+    <string name="reason_parametri_cambiati">Impostazioni della fotocamera cambiate</string>
+    <string name="reason_non_riempita">Il rettangolo luminoso della TV non riempie la zona di misura</string>
+    <string name="reason_saturo">Saturo</string>
+    <string name="reason_segnale_basso">Segnale troppo basso</string>
+    <string name="reason_pochi_frame">Troppo pochi frame</string>
+    <string name="reason_non_lineare">La luce letta non cresce in proporzione al tempo di posa</string>
+    <string name="reason_banding">Sfarfallio troppo forte</string>
+    <string name="reason_forma_pq">I rapporti tra i rettangoli non seguono la curva PQ</string>
+    <string name="reason_ok">OK</string>
+
+    <!-- Leggibilità (M4, passo 6b) -->
+    <string name="camera_used">Usa la fotocamera %1$s: ha RAW, controllo manuale e mosaico Bayer.</string>
+    <string name="show_details">Mostra i dettagli della fotocamera</string>
+    <string name="hide_details">Nascondi i dettagli della fotocamera</string>
+    <string name="step_tv">1. Scegli la TV</string>
+    <string name="step_calibrate">2. Calibra</string>
+    <string name="step_measure">3. Misura</string>
+    <string name="step_gamma">2. Misura la gamma SDR</string>
+
+    <!-- Gamma SDR -->
+    <string name="gamma_title">Gamma SDR, modalità %1$s</string>
+    <string name="guide_show">Come si misura</string>
+    <string name="guide_hide">Nascondi le istruzioni</string>
+    <string name="guide_text">Prima\n• Lascia la TV accesa per 30 minuti.\n• Fai buio nella stanza: chiudi le tende, spegni le luci. La luce della stanza fa sembrare più chiari i grigi scuri.\n• Riproduci 12-gamma-sdr-apl.mp4 come guardi o giochi di solito: il risultato riguarda lettore e TV insieme.\n• Usa il video HEVC. Se la TV non lo apre, usa quello H.264. Per il confronto prima / dopo usa sempre lo stesso video.\n\nSulla TV\n• Scegli la modalità immagine da controllare e scrivi il suo nome qui sotto.\n• Spegni risparmio energetico, sensore di luce ambientale e contrasto dinamico.\n• Annota luminosità, contrasto, gamma, local dimming e livello del nero HDMI, così li puoi rimettere. Poi non cambiarli mentre misuri.\n\nIl telefono\n• Mettilo su un treppiede o un supporto fermo. Mai in mano.\n• Metti il video in pausa sul primo rettangolo bianco, dopo circa 33 secondi. L\'obiettivo va davanti al suo centro, a circa 2 cm dallo schermo. Niente deve toccare lo schermo.\n• Il telefono deve essere parallelo allo schermo: controlla col righello che i due bordi lunghi siano alla stessa distanza.\n• Togli il risparmio energetico del telefono.\n\nLa misura\n• Con il video in pausa sul primo rettangolo bianco premi Prova i tempi: dura circa 6 secondi. L\'app sceglie i tempi di posa adatti alla TV.\n• Poi riporta il video all\'inizio, premi Avvia la cattura e dopo Play sulla TV.\n• Per un prima / dopo usa gli stessi tempi: l\'app lo propone da sola, senza rifare la prova.\n\nSe non riesce\n• L\'app dice cosa è andato storto e cosa fare. Riporta il video all\'inizio e riprova senza spostare il telefono.\n• Se fallisce due volte per lo stesso motivo, usa Segnala questo telefono su GitHub.</string>
+    <string name="gamma_aim">Telefono fermo, parallelo allo schermo, obiettivo a circa 2 cm dal centro del rettangolo bianco. Stanza buia.</string>
+    <string name="action_gamma_saturo">il bianco è troppo luminoso per questo telefono. Abbassa la luminosità (retroilluminazione) della TV, annota il valore e riprova. Il risultato vale poi per quella luminosità.</string>
+    <string name="action_gamma_segnale_basso">l\'immagine è troppo scura per questo telefono. Controlla che l\'obiettivo sia davanti al rettangolo bianco. Se lo è, alza la luminosità (retroilluminazione) della TV, annota il valore e riprova.</string>
+    <string name="gamma_mean">Gamma media: %1$s</string>
+    <string name="gamma_greys">Grigi nella media: %1$d di %2$d.</string>
+    <string name="gamma_some_greys">Mancano dei grigi: confronta questa media solo con medie sugli stessi grigi.</string>
+    <string name="info_title">Da sapere</string>
+    <string name="black_white">Nero / bianco: %1$s%% (stimato). È la luce che resta con lo schermo nero: il nero della TV più la luce della stanza. Fa sembrare i grigi scuri più chiari di quello che sono.</string>
+    <string name="info_moving">Luce che si muove: il grigio %1$d%% è quello cambiato di più mentre era sullo schermo, %2$s (misurato). Un cambio grande può venire da una regolazione automatica della TV.</string>
+    <string name="info_quads">Gamma media nei quattro quadranti della zona: %1$s (misurata). Se sono lontane, il risultato dipende da dove guarda il telefono: telefono inclinato, riflessi o TV non uniforme.</string>
+    <string name="info_none">Nessun dato.</string>
+    <string name="compare">Confronta con una misura di prima</string>
+    <string name="compare_none">Non c\'è una misura da confrontare. Ne serve una riuscita, fatta prima su questa TV, con lo stesso video e gli stessi tempi di posa: HEVC e H.264 non si confrontano tra loro. Per avere gli stessi tempi, prima di misurare lascia la spunta su «Usa gli stessi tempi».</string>
+    <string name="compare_no_greys">Le due misure non hanno grigi in comune.</string>
+    <string name="compare_text">Prima: %1$s\nDopo: %2$s\n\nGamma media prima: %3$s, dopo: %4$s. Grigi letti tutte e due le volte: %5$d.\n\nVale solo se il telefono non si è mosso tra le due misure. Dice cosa è cambiato, non se è meglio.\n\nIl grigio al 90%% è il meno sicuro: lì un cambio sotto l\'1%% di luce può venire dalla fotocamera.</string>
+    <string name="reference_title">Confronta con</string>
+    <string name="reference_mean">Su questi grigi %1$s darebbe una media di %2$s. Guarda i singoli grigi: curve diverse possono avere una media simile.</string>
+    <string name="gap_title">Luce rispetto al riferimento</string>
+    <string name="chart_reference">0 = %1$s</string>
+    <string name="gap_cell">%1$s di luce (da %2$s a %3$s)</string>
+    <string name="verdict_light">Più chiaro del riferimento.</string>
+    <string name="verdict_dark">Più scuro del riferimento.</string>
+    <string name="verdict_same">Non si distingue dal riferimento.</string>
+    <string name="gap_notes">Tra parentesi: il valore più basso e il più alto nei quattro quadranti della zona misurata. Se sono lontani, la lettura è incerta: «non si distingue» non vuol dire che la TV va bene.\n\nLe parentesi mostrano solo le differenze dentro la zona misurata, non tutto l\'errore. Non prendere sul serio scarti sotto il 2% di luce.\n\nIl grigio al 90% è il meno sicuro.\n\nDue misure in serate diverse possono differire più di quanto dicono le parentesi.\n\nIl risultato vale per una scena di luminosità media: con scene molto scure o molto chiare la TV può comportarsi in modo diverso.\n\nSotto il 20% la gamma non viene misurata: un buon risultato non garantisce le ombre più scure.\n\nProblema aperto: lo sfarfallio lento della TV. Una prova breve sceglie tra tempi adatti a uno sfarfallio di 120 volte al secondo e tempi adatti a 100. Con altri ritmi il numero può essere sbagliato senza che l\'app se ne accorga.\n\nÈ solo la curva della luce, mai i colori.</string>
+    <string name="frames_info_gamma">Catture fallite: %1$d, frame persi: %2$d. File: %3$s</string>
+    <string name="preview_description">Anteprima della fotocamera. Il rettangolo giallo è la zona di misura.</string>
+    <string name="preview_frozen">Misura in corso.\nÈ normale che l\'immagine sia ferma.</string>
+    <string name="signal_description">Livello del segnale</string>
+    <string name="headline_peak">Picco massimo: %1$s, finestra %2$d%%</string>
+    <string name="headline_ok">✓ Riuscita</string>
+    <string name="headline_failed">✗ Non riuscita</string>
+    <string name="c_explain">c controlla che la TV mostri i grigi medi come in calibrazione. Va bene finché non compare l\'avviso Ricalibra.</string>
+    <string name="c_detail">Mezzitoni c: è il rettangolo a 203 nits di questo video diviso per quello della calibrazione. 1 vuol dire grigi medi come in calibrazione; sotto 1 la TV li mostra più scuri (succede con i metadati a 10000 nits di questo video, con un\'altra modalità o se qualcosa si è spostato). I nits delle finestre non usano c.</string>
+    <string name="what_to_do">Cosa fare: %1$s</string>
+    <string name="action_interrotta">non uscire dall\'app e non spegnere lo schermo durante la cattura, poi riprova.</string>
+    <string name="action_camera_errore">chiudi le altre app che usano la fotocamera e riprova.</string>
+    <string name="action_calibrazione_assente">premi Calibra prima di misurare.</string>
+    <string name="action_video_non_valido">controlla che sulla TV giri il video scritto sul pulsante che hai premuto.</string>
+    <string name="action_sincronia_persa">riporta il video all\'inizio, premi Avvia e poi Play; non mettere in pausa e non usare il telecomando finché la cattura non finisce.</string>
+    <string name="action_parametri_cambiati">chiudi le altre app che usano la fotocamera e riprova; se succede ancora, segnalalo.</string>
+    <string name="action_non_riempita">centra il telefono: il rettangolo giallo deve stare tutto dentro il rettangolo luminoso della TV.</string>
+    <string name="action_saturo_segnale_basso">controlla la lista di controllo (modalità e luminosità della TV) e riprova; in modalità Filmmaker lo sfarfallio della TV può causarlo; se succede ancora, segnalalo.</string>
+    <string name="action_pochi_frame">togli il risparmio energetico del telefono, chiudi le altre app e riprova.</string>
+    <string name="action_banding">controlla che il risparmio energetico della TV sia spento e riprova.</string>
+    <string name="action_non_lineare">riprova. Può dipendere dal telefono o da una TV che sfarfalla: l\'app non sa distinguerli. Per capirlo, prova un\'altra modalità immagine: il risultato vale solo per quella modalità. Se succede anche con un\'altra TV, segnalalo con Segnala questo telefono su GitHub.</string>
+    <string name="action_forma_pq">controlla le impostazioni della TV nella lista di controllo e ricalibra.</string>
+    <string name="issue_title">Compatibilità: %1$s %2$s</string>
+    <string name="tv_name">Nome della TV</string>
+    <string name="action_gamma_sincronia_persa">controlla che l\'obiettivo sia davanti al rettangolo bianco. Poi riporta il video all\'inizio, premi Avvia e poi Play, e non toccare niente finché la cattura non finisce.\n\nSe succede ancora, una causa possibile è che sullo schermo il bianco e il grigio più chiaro sembrino uguali, per esempio col Contrasto della TV troppo alto. Annota il valore, abbassalo e riprova.</string>
+    <string name="action_gamma_video_non_valido">riproduci il video 12 dall\'inizio e riprova.</string>
+    <string name="reference_22">2,2</string>
+    <string name="reference_24">2,4</string>
+    <string name="read_ok">Lettura riuscita. Non vuol dire che la TV è regolata bene: guarda gli scarti qui sotto.</string>
+    <plurals name="read_partial">
+        <item quantity="one">Lettura parziale: %1$d grigio su %2$d. Non vuol dire che la TV è regolata bene: guarda gli scarti qui sotto.</item>
+        <item quantity="many">Lettura parziale: %1$d grigi su %2$d. Non vuol dire che la TV è regolata bene: guarda gli scarti qui sotto.</item>
+        <item quantity="other">Lettura parziale: %1$d grigi su %2$d. Non vuol dire che la TV è regolata bene: guarda gli scarti qui sotto.</item>
+    </plurals>
+    <string name="closest">Delle tre curve, la più vicina è %1$s.</string>
+    <string name="largest_gap">Lo scarto più grande da %1$s è al grigio %2$d%%: %3$s di luce (misurato).</string>
+    <string name="greys_title">Grigio per grigio (misurato)</string>
+    <string name="grey_title">Grigio %1$d%%: gamma %2$s</string>
+    <string name="grey_missing">Grigio %1$d%%</string>
+    <string name="compare_title">Grigio %1$d%%: gamma prima %2$s, dopo %3$s</string>
+    <string name="light_only">%1$s di luce</string>
+
+    <!-- Prova breve dei tempi (ADR 0058) -->
+    <string name="start_probe">Prova i tempi</string>
+    <string name="probe_first">Prima una prova breve, circa %1$d s. Metti il video in pausa sul primo rettangolo bianco, poi premi Prova i tempi. Il video resta in pausa.</string>
+    <string name="gamma_duration">La misura si ferma da sola dopo %1$d s; Ferma la chiude prima.</string>
+    <string name="probe_running">Provo i tempi. Lascia il video in pausa sul bianco. Frame: %1$d.</string>
+    <string name="probe_done">Prova riuscita. Sfarfallio con i tempi di partenza: %1$s.</string>
+    <string name="scale_ready">Tempi di posa scelti: %1$s.\n\nAdesso:\n1. Riporta il video all\'inizio.\n2. Premi Avvia la cattura.\n3. Poi premi Play sulla TV.</string>
+    <string name="probe_moving">La luce cambiava durante la prova: nessun tempo scelto.\nCosa fare: metti il video in pausa sul primo rettangolo bianco, aspetta che spariscano le scritte del lettore e ripeti la prova.</string>
+    <string name="probe_again">Nessun tempo scelto. Con il video in pausa sul primo rettangolo bianco, ripeti la prova.</string>
+    <string name="same_scale">Usa gli stessi tempi della misura del %1$s, modalità %2$s (%3$s). Serve per un prima / dopo. Togli la spunta per rifare la prova.</string>
+    <string name="scale_used">Tempi di posa usati: %1$s.</string>
+    <string name="scale_120">8,33 / 33,3 / 133 ms</string>
+    <string name="scale_retry">Tempi cambiati: nell\'ultima misura in questa modalità lo sfarfallio era troppo forte.</string>
+    <string name="compare_lost">Per un prima / dopo rifai anche la misura «prima»: quella del %1$s (%2$s) ha altri tempi.</string>
+    <string name="action_gamma_banding_retry">controlla che il risparmio energetico della TV sia spento, poi misura di nuovo. L\'app userà da sola gli altri tempi di posa, %1$s, senza rifare la prova.</string>
+    <string name="action_gamma_banding">controlla che il risparmio energetico della TV sia spento, poi rifai la prova dei tempi. Se succede ancora, questa modalità della TV sfarfalla troppo per l\'app.</string>
+</resources>
