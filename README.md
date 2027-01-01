@@ -4,7 +4,7 @@ An open-source Android app that checks the **SDR gamma** of a TV with the phone'
 
 [Italiano, in breve](#italiano-in-breve)
 
-**Status: beta in preparation, nothing to install yet.** It has been tried with **one phone only** (Oppo Find X9) and on the few screens [listed below](#screens-tried). In this file, NOT VERIFIED means exactly that: nobody has checked it.
+**Status: first beta, 0.9.0-beta** ([download](https://github.com/SR3Diaz/tv-nits-meter/releases/tag/v0.9.0-beta)). It has been tried with **one phone only** (Oppo Find X9) and on the few screens [listed below](#screens-tried). In this file, NOT VERIFIED means exactly that: nobody has checked it.
 
 ## What it does
 
@@ -39,25 +39,28 @@ The app has no Internet permission, no Google services and no account. It asks o
 
 ## Install
 
-**DRAFT: nothing has been published yet.** Links marked "at release" are added when the beta comes out.
+The [release page](https://github.com/SR3Diaz/tv-nits-meter/releases/tag/v0.9.0-beta) holds five files: the APK, the two videos, [`LICENSE`](LICENSE) and [`THIRD-PARTY.md`](THIRD-PARTY.md).
 
-The release page holds five files: the APK, the two videos, [`LICENSE`](LICENSE) and [`THIRD-PARTY.md`](THIRD-PARTY.md).
-
-1. **Download the app:** `tv-gamma-check-0.9.0-beta.apk` (link: at release). It is not on Google Play.
+1. **Download the app:** `tv-gamma-check-0.9.0-beta.apk`, from the [release page](https://github.com/SR3Diaz/tv-nits-meter/releases/tag/v0.9.0-beta). It is not on Google Play.
 2. **Download the video** you need, from the same page. Copy it to a USB stick, or to the player you normally use.
 3. **Check the files** (optional, but a good habit). In Windows PowerShell: `Get-FileHash <file>`. The result must match this table:
 
    | File | SHA-256 |
    |---|---|
-   | `tv-gamma-check-0.9.0-beta.apk` | at release |
+   | `tv-gamma-check-0.9.0-beta.apk` | `7acc525112db548500824d2a45e1e9df8c96eaf52bc5e37aece977e65a52d9b4` |
    | `12-gamma-sdr-apl.mp4` | `bb4b8739abf695c620dde148819a978ba7af43458e60ebe1a72f76e25818ed69` |
    | `12-gamma-sdr-h264.mp4` | `717da200ee675221bdcc15e2b96196ae75d6dbf02c47c86be3b104cc989872db` |
 
-   SHA-256 of the signing certificate, for `apksigner verify --print-certs`: `3618abc539100d9adcf9f8d8de5fbe4cd1ad6f0c5e4ae7152445d3f081c2fd3b`.
-4. **Open the APK on the phone.** Android asks you to allow installs from the app you opened it with (browser or file manager): allow it, install, then turn the permission off again. Names and steps change from phone to phone.
+   SHA-256 of the signing certificate, for `apksigner verify --print-certs`: `3618abc539100d9adcf9f8d8de5fbe4cd1ad6f0c5e4ae7152445d3f081c2fd3b`. The APK is built from commit `f747650`.
+4. **Open the APK on the phone.** On the Oppo Find X9 (Android 17), from the file manager, this is what came up, in order:
+   - Android asked to allow installs from the file manager. Allow it, and turn the permission off again at the end.
+   - It asked to confirm.
+   - Google Play Protect said it had never seen this app and offered to **send it to Google for a security scan**. We accepted, and it answered that the app looks safe.
+
+   **That was an update** of a copy already on the phone. A first installation, and a download from the browser: NOT VERIFIED. Names and steps change from phone to phone.
 5. **Updates** go on top of the old version. Do not uninstall first: you would lose your measurements.
 
-**If Android blocks the installation.** Google is introducing a check on who develops an app, and this app is **not registered** with it. According to Google's pages, it started on 30 September 2026 in Brazil, Indonesia, Singapore and Thailand and reaches the rest of the world in 2027. Those pages do not agree on whether it already covers apps downloaded outside the stores that take part. For apps that are not registered they describe two ways: a one-time "advanced flow" in the developer options, with a 24-hour wait, or `adb`. Sources, read on 2026-12-31: [guide](https://developer.android.com/developer-verification/guides), [Android blog](https://android-developers.googleblog.com/2026/06/android-developer-verification.html), [Android Help](https://support.google.com/android/answer/17065026), [advanced flow](https://support.google.com/android/answer/17588095). NOT VERIFIED on a phone.
+**If Android blocks the installation.** Google is introducing a check on who develops an app, and this app is **not registered** with it. According to Google's pages, it started on 30 September 2026 in Brazil, Indonesia, Singapore and Thailand and reaches the rest of the world in 2027. Those pages do not agree on whether it already covers apps downloaded outside the stores that take part. For apps that are not registered they describe two ways: a one-time "advanced flow" in the developer options, with a 24-hour wait, or `adb`. Sources, read on 2026-12-31: [guide](https://developer.android.com/developer-verification/guides), [Android blog](https://android-developers.googleblog.com/2026/06/android-developer-verification.html), [Android Help](https://support.google.com/android/answer/17065026), [advanced flow](https://support.google.com/android/answer/17588095). On the Find X9 this check did not show up (2027-01-01). The two ways: NOT VERIFIED on a phone.
 
 ## How to use it
 
@@ -161,6 +164,10 @@ The test videos on the release page: [Creative Commons Attribution 4.0](https://
 App Android open source che controlla la **gamma SDR** di una TV con la fotocamera posteriore del telefono, senza colorimetro. Un video mostra otto grigi, ognuno tra due bianchi: l'app misura quanta luce fa ogni grigio rispetto al bianco e la confronta con 2,2, 2,4 o sRGB, grigio per grigio.
 
 **Non controlla i colori, non dà i nits, non misura l'HDR e non regola la TV.** **Sotto il 20% la gamma non viene misurata:** un buon risultato non garantisce le ombre più scure. Nessuno strumento ha controllato i risultati. I dati delle prove sono in [`docs/validation/`](docs/validation/).
+
+**Stato: prima beta, 0.9.0-beta.** APK e video sono nella [pagina della release](https://github.com/SR3Diaz/tv-nits-meter/releases/tag/v0.9.0-beta); le impronte SHA-256 per controllarli sono nella tabella in "Install", qui sopra.
+
+**Installazione:** apri l'APK sul telefono. Sul Find X9, dal gestore file, Android ha chiesto di permettere le installazioni da quell'app (alla fine togli il permesso) e poi la conferma. Google Play Protect non aveva mai visto l'app e ha proposto di **mandarla a Google per l'analisi**: abbiamo accettato, e ha risposto che sembra sicura. Era un **aggiornamento**: la prima installazione e il download dal browser sono NON VERIFICATI. Gli aggiornamenti si installano sopra: non disinstallare prima, perderesti le misure.
 
 **Come si usa:** TV accesa da 30 minuti e stanza buia; telefono fermo su un supporto, a circa 2 cm dal primo rettangolo bianco, con il video in pausa; **Prova i tempi**; video all'inizio, **Avvia la cattura**, poi Play. Le istruzioni complete sono nell'app, in italiano. **Esporta il CSV prima di uscire dal risultato:** l'app non ha un elenco delle misure vecchie, quindi dopo non puoi riaprirlo. Se disinstalli l'app le misure si perdono.
 

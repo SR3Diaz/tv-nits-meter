@@ -86,7 +86,7 @@ jobs:
   video:
     if: github.event_name == 'workflow_dispatch' || github.event_name == 'release'
     runs-on: ubuntu-24.04
-    timeout-minutes: 330 # 3 video: 44 min 35 s al primo avvio; con quelli di adesso circa 200 min, stima mai provata; massimo di GitHub 360
+    timeout-minutes: 330 # 12 video: 2 ore e 48 minuti (2026-12-31); massimo di GitHub 360
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
